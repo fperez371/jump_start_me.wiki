@@ -21,6 +21,8 @@
 | `body`               | text      | not null                       |
 | `category`           | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
+| `goal_amt`           | integer   | not null                       |
+| `raised_amt`         | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
