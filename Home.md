@@ -1,0 +1,43 @@
+# Database Schema
+
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed         |
+| `email`           | string    | not null, indexed, unique |         
+| `password_digest` | string    | not null                  |
+| `card_info`       | string    |                           |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `username, unique: true`
++ index on `session_token, unique: true`
+  
+## `project`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `body`               | text      | not null                       |
+| `category`           | string    | not null                       |
+| `creator_id`         | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `creator_id` references `users`
++ index on `creator_id`
+  
+## `backed_projects`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `backer_id`       | integer   | not null, indexed, foreign key |
+| `proj_id`         | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `backer_id` references `users`
++ `proj_id` references `projects`
++ index on `backer_id`
++ index on `proj_id`
