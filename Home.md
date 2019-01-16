@@ -7,7 +7,6 @@
 | `username`        | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
-| `card_info`       | string    |                           |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
