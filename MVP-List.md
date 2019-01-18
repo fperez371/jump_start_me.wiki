@@ -17,6 +17,7 @@
    * Introduction to the apps features 
    * sections highlighting any debugging struggles as well as impressive pieces of code
 _____________
-* # BONUS:
-   * ## Credit card Payments
-     * Handling the logic for processing payments, perhaps giving the demo user "funds"
+ ## BONUS:
+  * ## Credit card Payments
+   * Handling the logic for processing payments, perhaps giving the demo user "funds"
+  * ## Embedded video on projects
