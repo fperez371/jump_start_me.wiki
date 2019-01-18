@@ -23,7 +23,7 @@
 | `category`           | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `goal_amt`           | integer   | not null                       |
-| `raised_amt`         | integer   | not null                       |
+| `deadline`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -35,7 +35,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `backer_id`       | integer   | not null, indexed, foreign key |
-| `proj_id`         | integer   | not null, indexed, foreign key |             
+| `proj_id`         | integer   | not null, indexed, foreign key |
+| `donation`         | integer   | not null, indexed             |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -43,4 +44,5 @@
 + `proj_id` references `projects`
 + index on `backer_id`
 + index on `proj_id`
++ `donations` belong_to `users`
 
