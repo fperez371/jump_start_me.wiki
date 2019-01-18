@@ -30,7 +30,7 @@
 + `creator_id` references `users`
 + index on `creator_id`
   
-## `backed_projects`
+## `contributions`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -43,3 +43,4 @@
 + `proj_id` references `projects`
 + index on `backer_id`
 + index on `proj_id`
+
