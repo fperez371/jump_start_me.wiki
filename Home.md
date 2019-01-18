@@ -23,7 +23,7 @@
 | `category`           | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `goal_amt`           | integer   | not null                       |
-| `deadline`           | integer   | not null                       |
+| `deadline`           | datetime  | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
