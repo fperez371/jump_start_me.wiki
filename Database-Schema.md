@@ -47,3 +47,13 @@
 + index on `backer_id`
 + index on `proj_id`
 + `donations` belong_to `users`
+
+## `rewards`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `proj_id`         | integer   | not null, indexed, foreign key |
+| `total donations` | integer   | not null                       |   
+| `description`     | text      | not null                       |      
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
