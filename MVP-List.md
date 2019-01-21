@@ -8,8 +8,10 @@
    * Projects can be created, edited, and deleted.
    * Projects will have descriptive text, images, and a category.
    * Projects will also display current funding as well as funding goal.
-* ## Contributions (1.5 days, 1/29/19)
+* ## Contributions  (1 day, 1/29/19)
    * Joins table that keeps track of total funding and from which users.
+* ## Rewards (1 day, 1/30/19)
+   * Rewards table that will track of user and their potentially multiple or singular donations. 
 * ## Search (2 days, 1/31/19)
    * Projects can be searched for by name or category
    * search bar will give autocomplete suggestions
