@@ -8,19 +8,20 @@
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `image_url`       | string    |                           |
-| `followed_project_id`| integer    |                   |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
++ has_many `donations`
   
 ## `project`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | text      | not null                       |
+| `name`               | string    | not null                       |
 | `category`           | string    | not null                       |
 | `p_image_url`        | string    |                                |
 | `creator_id`         | integer   | not null, indexed, foreign key |
@@ -46,7 +47,7 @@
 + `proj_id` references `projects`
 + index on `backer_id`
 + index on `proj_id`
-+ `donations` belong_to `users`
++ belongs_to `users`
 
 ## `rewards`
 | column name       | data type | details                        |
