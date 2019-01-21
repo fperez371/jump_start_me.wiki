@@ -22,6 +22,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `body`               | text      | not null                       |
 | `category`           | string    | not null                       |
+| `p_image_url`        | string    |                                |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `goal_amt`           | integer   | not null                       |
 | `deadline`           | datetime  | not null                       |
