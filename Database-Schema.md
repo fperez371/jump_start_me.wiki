@@ -54,7 +54,7 @@
 | `id`              | integer   | not null, primary key          |
 | `proj_id`         | integer   | not null, indexed, foreign key |
 | `total donations` | integer   | not null                       |   
-| `description`     | text      | not null                       |      
+| `goal`            | text      | not null                       |      
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -67,5 +67,7 @@
 | `reward_description`     | text      | not null                       |      
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ `proj_id` references `projects`
 
 
