@@ -23,7 +23,6 @@
 | `body`               | text      | not null                       |
 | `name`               | string    | not null                       |
 | `category`           | string    | not null                       |
-| `p_image_url`        | string    |                                |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `goal_amt`           | integer   | not null                       |
 | `deadline`           | datetime  | not null                       |
@@ -39,7 +38,7 @@
 | `id`              | integer   | not null, primary key          |
 | `backer_id`       | integer   | not null, indexed, foreign key |
 | `proj_id`         | integer   | not null, indexed, foreign key |
-| `donation`         | integer   | not null, indexed             |             
+| `donation`        | integer   | not null, indexed              |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -49,7 +48,7 @@
 + index on `proj_id`
 + belongs_to `users`
 
-## `rewards`
+## `stretch goals`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -58,3 +57,15 @@
 | `description`     | text      | not null                       |      
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
+## `rewards`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `proj_id`         | integer   | not null, indexed, foreign key |
+| `reward_amt`      | integer   | not null                       |   
+| `reward_description`     | text      | not null                       |      
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+
