@@ -16,13 +16,14 @@
 + index on `session_token, unique: true`
 + has_many `donations`
   
-## `project`
+## `projects`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | text      | not null                       |
 | `name`               | string    | not null                       |
 | `category`           | string    | not null                       |
+| `proj_image_url`     | string    |                                |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `goal_amt`           | integer   | not null                       |
 | `deadline`           | datetime  | not null                       |
