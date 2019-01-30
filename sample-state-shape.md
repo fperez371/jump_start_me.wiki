@@ -36,22 +36,19 @@
     users: {
       1: {
         id: 1,
-        username: "sample user 1"
+        name: "sample user 1"
         email: "sampleuseremail@email.com",
-        img_url: "image_url1.jpg",
         
       }
       2: {
         id: 2,
-        username: "sample user 2",
+        name: "sample user 2",
         email: "sampleuseremail2@email.com",
-        img_url: "image_url2.jpg"
       },
       3: {
         id: 3,
-        username: "sample user 3",
+        name: "sample user 3",
         email: "sampleuseremail2@email.com",
-        img_url: "image_url3.jpg"
       },
     rewards: {
       1: {
@@ -72,7 +69,6 @@
     currentUser: {
       id: 2,
       username: "sample user 2",
-      img_url: "image_url2.jpg"
     }
   }
 }
